@@ -15,6 +15,7 @@ jobs:
       - run:
           name: Instalar dependencias y ejecutar pruebas unitarias
           command: |
+            sudo apt-get update && sudo apt-get install -y libpq-dev python3-dev
             python3 -m pip install --upgrade pip
             pip install --no-cache-dir -r app/requirements.txt
             pytest -v app/tests
